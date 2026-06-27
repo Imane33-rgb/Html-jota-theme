@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Polaroid</title>
+    <script src="assets/js/bouton_menu.js" defer></script>
+    <script src="assets/js/affichagedate.js" defer></script>
+    <script src="assets/js/animationstart.js" defer></script>
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+    <!-- animation -->
+    <div class="animation-container">
+      <video autoplay muted class="animation-gif">
+        <source src="assets/videos/Jota1.mkv" type="video/mp4" />
+      </video>
+    </div>
+
+    <!--============ navigation ================-->
+
+    <nav id="navigation">
+      <a href="main">main</a>
+    </nav>
+    <!--============== user section =============-->
+    <div class="user-section">
+      <a href=""
+        ><img
+          class="user-icon"
+          src="https://www.svgrepo.com/show/535711/user.svg"
+          alt=""
+      /></a>
+    </div>
+
+ 
+
+    <!--================ entete ================-->
+    <header class="entete">
+      <!------------- date ----------------->
+      <div class="section-date" id="date"></div>
+
+      <div class="navigation_logo">
+        <img src="assets/images/logo.png" alt="Logo" />
+      </div>
+      <!--===== barre de recherche ===============-->
+      <div class="search-bar">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search..."
+          oninput="search()"
+        />
+        <button>Search</button>
+      </div>
+      <!--======== affichage des resultats de =========recherche -->
+      <div class="search-results"></div>
+      <div class="bouton_menu">
+        <button class="bouton">&#9776;</button>
+      </div>
+    </header>
+
+    <!--=============== tags ====================-->
+
+    <div class="categories">
+      <div class="category-tags">
+        <a class="tag-pill" href=""></a>
+      </div>
+    </div>  
+     <!-- étoiles -->
+
+    <div class="stars-container">
+        <a href=""><img class="star1" src="assets/images/star.svg" alt="">Link1</a>
+         <a href=""><img class="star1" src="assets/images/star.svg" alt="">Link1</a>
+    </div>
+
+    <!--=================================== section resumes ===================-->
+
+    <main class="main-section">
+
+      <div class="previews-container">
+        <h1 class="articles">Previews</h1>
+
+        <div class="post-card">
+          <h2></h2>
+          <img src="https://i.pinimg.com/736x/71/12/c7/7112c78c5b61c20478fe4285dfe1ce5d.jpg" alt="" />
+          <p></p>
+          <a href="">Read more</a>
+
+          <div class="post-tags">
+            <a class="tag-post" href=""> POST</a>
+          </div>
+
+       
+      </div>
+     <div class="post-card">
+          <h2></h2>
+          <img src="https://i.pinimg.com/1200x/8d/07/db/8d07dbad4c64aa3d58afe8b660870711.jpg" alt="" />
+          <p></p>
+          <a href="">Read more</a>
+
+          <div class="post-tags">
+            <a class="tag-post" href=""> POST</a>
+          </div>
+        </div>
+
+         <div class="post-card">
+          <h2></h2>
+          <img src="https://i.pinimg.com/1200x/8d/07/db/8d07dbad4c64aa3d58afe8b660870711.jpg" alt="" />
+          <p></p>
+          <a href="">Read more</a>
+
+          <div class="post-tags">
+            <a class="tag-post" href=""> POST</a>
+          </div>
+        </div>
+
+    </main>
+
+ <!--===================================== Newsletter section ======================= -->
+
+    <section class="newsletter-section">
+      <div class="newsletter-content">
+        <h1>Newsletter</h1>
+        <h3>
+          Subscribe to our newsletter to receive the latest updates and
+          exclusive content directly in your inbox.
+        </h3>
+        <label for="email">Email:</label>
+        <input type="text" placeholder="Enter your email" />
+
+        <button class="bouton-email" type="submit">Subscribe</button>
+      </div>
+    </section>
+    <div class="polaroid">
+        <img src="assets/images/Polaroid camera.png" alt="">
+    </div>
+
+    <!-- ==========footer section =========-->
+    <footer class="footer-section">
+      <div class="contacts">
+        <h2>Contacts</h2>
+        <a href=""> Facebook</a>
+        <a href=""> Instagram</a>
+        <a href=""> Twitter</a>
+      </div>
+    </footer>
+  </body>
+</html>

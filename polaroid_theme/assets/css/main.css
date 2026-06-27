@@ -1,0 +1,35 @@
+@import url("animationstart.css");
+@import url("navigation.css");
+@import url("post.css");
+@import url("mainsection.css");
+@import url("previews.css");
+@import url("newsletter.css");
+@import url("categories.css");
+@import url("user.css");
+@import url("footer.css");
+@import url("topcontent.css");
+@import url("search.css");
+@import url("star.css");
+
+/*color variables*/
+:root {
+  --body-color: #110c22;
+  --body-background: url(../images/grid-background.png);
+  /**/
+}
+
+body {
+  background-image: var(--body-background);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  transition: margin-left 0.3s ease-in-out;
+}
+html {
+  background-color: black;
+}

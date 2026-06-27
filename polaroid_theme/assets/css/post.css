@@ -1,0 +1,72 @@
+/*color variables*/
+:root {
+  --main_text-color: #c1c1c1;
+  --post-background-color: linear-gradient(
+    45deg,
+    #0c0c1b 0%,
+    #05082714 99%,
+    #1b142e 100%
+  );
+  --post-filter: blur(5px);
+  --post-filter-brightness: brightness(0.8);
+  --post-border-color: linear-gradient(
+    -45deg,
+    #0c0c1b 0%,
+    #05082714 99%,
+    #b0b0b0 100%
+  );
+  --readmore-color: rgb(48, 37, 84);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--main_text-color);
+}
+p {
+  color: var(--main_text-color);
+  line-height: 1.6;
+}
+.previews-container{
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+}
+
+.post-card img{
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  display: block;
+  aspect-ratio: 3 / 4;
+   object-fit: cover; 
+ 
+}
+
+.post-card {
+  overflow: hidden;
+  background: white;
+  transform: rotate(25deg);
+  border-radius: 5px;
+  max-width: 500px;
+  max-height: auto;
+  padding: 20px;
+  margin-bottom: 10px;
+  border: 5px solid white;
+  border-bottom: 40px solid white;
+
+}
+.post-card :nth-of-type(2){
+  transform: rotate(-25deg);
+}
+.post-card a {
+  text-decoration: none;
+  color: #616161;
+
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+

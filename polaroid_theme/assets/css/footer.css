@@ -1,0 +1,23 @@
+.footer-section{
+    display: flex;
+    gap: 30px;
+    background-color: black;
+    min-height: 200px;
+    width: auto;
+    align-items: center;
+    padding: 10px;
+}
+.contacts{
+    align-items: center;
+    min-width: 450px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  
+
+}
+.contacts a{
+    text-decoration: none;
+    color: white;
+    font-size: smaller;
+}

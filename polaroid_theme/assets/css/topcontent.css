@@ -1,0 +1,13 @@
+.top-content {
+  display: flex;
+  flex-direction: column;
+}
+.top-content img {
+  width: 100%;
+  max-width: 2500px;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 10px;
+
+  margin: 0 auto;
+}

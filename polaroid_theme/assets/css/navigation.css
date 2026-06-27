@@ -1,0 +1,131 @@
+/*=================color variables=================*/
+:root {
+  --main_text-color: #aa90ff;
+  --background-entete: #080910;
+  --background-navigation: linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 1) 0%,
+    rgba(28, 31, 54, 1) 100%
+  );
+  --liens-navigation: #f5f5f5;
+  --background-date: #1d2243;
+}
+
+.entete {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: var(--background-entete);
+}
+[id="navigation"] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  background: var(--background-navigation);
+  padding: 30px;
+  position: fixed;
+  z-index: 2;
+  height: 100vh;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.3s ease-in-out,
+    visibility 0.3s ease-in-out;
+  width: 300px;
+  transform: translateX(-100%);
+}
+[id="navigation"] .navigation_liens {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  list-style: none;
+  & a {
+    text-decoration: none;
+    color: var(--liens-navigation);
+  }
+}
+.navigation_logo{
+  display: flex;
+  align-self: center;
+}
+.navigation_logo img {
+  width: 50px;
+  height: 50px;
+}
+.bouton_menu {
+  height: 30px;
+  width: 30px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-content: flex-end;
+  flex-wrap: wrap;
+
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  .bouton {
+    border: none;
+    background: none;
+    cursor: pointer;
+    color: antiquewhite;
+    font-size: 1.3rem;
+  }
+}
+
+/*---- cacher la navigation grave au javascript---- */
+.est-cache {
+  opacity: 1;
+  visibility: visible;
+}
+.nav-ouverte {
+  margin-left: 300px;
+}
+
+/*-------style pour la date-------*/
+
+.section-date {
+  display: flex;
+  justify-content: flex-end;
+  padding: 5px;
+  background-color: var(--background-date);
+  border-radius: 5px;
+  padding: 5px 10px;
+}
+[id="date"] {
+  color: rgb(238, 238, 238);
+  font-family: "Arial", sans-serif;
+}
+
+@media (width < 700px) {
+  [id="navigation"] {
+    position: relative;
+    height: auto;
+    width: 100%;
+    margin: 0;
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    max-height: 500px;
+    overflow: hidden;
+    transition:
+      max-height 0.3s ease-in-out,
+      opacity 0.3s ease-in-out,
+      transform 0.3 ease-in-out;
+  }
+  .est-cache {
+    opacity: 0;
+    max-height: 0;
+    visibility: hidden;
+    transform: translateY(-100%);
+    padding: 0;
+  }
+
+  .nav-ouverte {
+    margin-left: 0;
+  }
+}

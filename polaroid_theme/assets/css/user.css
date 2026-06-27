@@ -1,0 +1,16 @@
+.user-section{
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px;
+  background-color: black; 
+  & a {
+    text-decoration: none;
+    border: none;
+  
+  } 
+} 
+.user-icon {
+         filter: invert(1);
+         width: 35px;
+         height: auto;
+    }
